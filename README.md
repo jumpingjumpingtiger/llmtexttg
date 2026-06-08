@@ -4,6 +4,7 @@
 Perform a CT/MR-style "tomography" scan of a novel. Upload a story and an LLM parses its **time axis, location axis, actors, and events**, then slices the text by character count and analyzes each slice. Drag the slice axis on the dashboard to watch each event appear as a colored circle that **grows as its word count accumulates and disappears when the event ends**.
 
 ## Vedios
+[![Demo](./assets/mainlogo.jpg)](https://www.youtube.com/watch?v=sd1jbKcgBMQ)
 
 
 ## Features
